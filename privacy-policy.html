@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Privacy Policy | Inventory System</title>
+    <style>
+      :root {
+        color-scheme: light;
+        --bg: #f4f1ea;
+        --card: #fffdf8;
+        --text: #1f2933;
+        --muted: #52606d;
+        --line: #d9d3c7;
+        --accent: #8b5e34;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        font-family: Georgia, "Times New Roman", serif;
+        color: var(--text);
+        background:
+          radial-gradient(circle at top, rgba(139, 94, 52, 0.10), transparent 38%),
+          linear-gradient(180deg, #f7f3eb 0%, var(--bg) 100%);
+      }
+
+      main {
+        max-width: 860px;
+        margin: 0 auto;
+        padding: 48px 20px 72px;
+      }
+
+      .card {
+        background: var(--card);
+        border: 1px solid var(--line);
+        border-radius: 18px;
+        padding: 32px 28px;
+        box-shadow: 0 12px 36px rgba(31, 41, 51, 0.08);
+      }
+
+      h1, h2 {
+        line-height: 1.2;
+        margin: 0 0 14px;
+      }
+
+      h1 {
+        font-size: 2.2rem;
+      }
+
+      h2 {
+        font-size: 1.15rem;
+        margin-top: 28px;
+      }
+
+      p, li {
+        font-size: 1rem;
+        line-height: 1.65;
+      }
+
+      p.lead {
+        font-size: 1.08rem;
+        color: var(--muted);
+        margin-bottom: 10px;
+      }
+
+      p.meta {
+        color: var(--muted);
+        margin-top: 0;
+      }
+
+      ul {
+        margin: 10px 0 0 20px;
+        padding: 0;
+      }
+
+      a {
+        color: var(--accent);
+      }
+
+      .footer {
+        margin-top: 28px;
+        padding-top: 18px;
+        border-top: 1px solid var(--line);
+        color: var(--muted);
+        font-size: 0.96rem;
+      }
+
+      @media (max-width: 640px) {
+        main {
+          padding: 20px 12px 32px;
+        }
+
+        .card {
+          padding: 22px 18px;
+          border-radius: 14px;
+        }
+
+        h1 {
+          font-size: 1.8rem;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <article class="card">
+        <h1>Privacy Policy</h1>
+        <p class="lead">
+          This privacy policy applies to the Inventory System application maintained by Joey B for internal inventory management and eBay listing workflows.
+        </p>
+        <p class="meta">Last updated: March 30, 2026</p>
+
+        <h2>Overview</h2>
+        <p>
+          The application is used to manage local inventory records, generate labels, and interact with eBay APIs for OAuth authorization and order or listing-related workflows.
+        </p>
+
+        <h2>Information Collected</h2>
+        <p>The application may process the following information:</p>
+        <ul>
+          <li>eBay account identifiers and OAuth tokens needed to authorize API access</li>
+          <li>eBay listing data such as item numbers, titles, quantities, prices, and related listing metadata</li>
+          <li>eBay order data needed to reconcile sold items</li>
+          <li>Local inventory data entered by the operator, including SKUs, notes, condition details, and storage locations</li>
+        </ul>
+
+        <h2>How Information Is Used</h2>
+        <p>Information is used only for legitimate business and operational purposes, including:</p>
+        <ul>
+          <li>connecting the application to authorized eBay accounts</li>
+          <li>importing and reconciling inventory and order information</li>
+          <li>maintaining local stock and listing records</li>
+          <li>printing internal barcode labels and supporting inventory handling</li>
+        </ul>
+
+        <h2>Data Sharing</h2>
+        <p>
+          This application is not intended to sell personal information or share data with unrelated third parties.
+        </p>
+        <p>
+          Information is shared only as necessary to operate the application with services explicitly used by the business, such as eBay API services and hosting needed to publish this policy.
+        </p>
+
+        <h2>Data Storage</h2>
+        <p>
+          Inventory and related operational data are primarily stored locally by the operator, including in local SQLite database files and local configuration files.
+        </p>
+        <p>
+          OAuth credentials and related secrets are expected to be stored by the operator in local environment variables or local configuration files under the operator's control.
+        </p>
+
+        <h2>Data Retention</h2>
+        <p>
+          Data is retained for as long as needed for inventory operations, recordkeeping, troubleshooting, and related business purposes, unless a different retention period is required by law.
+        </p>
+
+        <h2>Security</h2>
+        <p>
+          Reasonable steps are taken to limit access to business data and credentials. However, no method of storage or transmission is completely secure, and absolute security cannot be guaranteed.
+        </p>
+
+        <h2>Third-Party Services</h2>
+        <p>This application may interact with third-party services including:</p>
+        <ul>
+          <li>eBay</li>
+          <li>GitHub Pages, for hosting this privacy policy</li>
+        </ul>
+        <p>Use of those services is also subject to their own terms and privacy policies.</p>
+
+        <h2>Children's Privacy</h2>
+        <p>
+          This application is not directed to children under 13 and is not intended for consumer use by children.
+        </p>
+
+        <h2>Changes to This Policy</h2>
+        <p>
+          This privacy policy may be updated from time to time. The updated version will be posted at this URL with a revised "Last updated" date.
+        </p>
+
+        <h2>Contact</h2>
+        <p>If you have questions about this privacy policy, contact:</p>
+        <ul>
+          <li>Business name: [Your Business Name]</li>
+          <li>Contact email: [your-email@example.com]</li>
+        </ul>
+
+        <div class="footer">
+          <p>
+            Markdown source: <a href="./privacy-policy.md">privacy-policy.md</a>
+          </p>
+        </div>
+      </article>
+    </main>
+  </body>
+  </html>
